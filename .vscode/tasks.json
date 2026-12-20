@@ -1,0 +1,28 @@
+
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run C Program (Ubuntu WSL)",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "-lc",
+        "gcc -Wall -Wextra \"${file}\" -o \"${fileDirname}/${fileBasenameNoExtension}\" && \"${fileDirname}/${fileBasenameNoExtension}\""
+      ],
+      "options": {
+        "cwd": "${fileDirname}"
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    }
+  ]
+}
